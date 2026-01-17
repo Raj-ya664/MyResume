@@ -1,0 +1,167 @@
+%-------------------------
+% Resume in LaTeX
+% Author : Raj Yadav
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small#4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]} 
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Raj Yadav} \\ \vspace{1pt}
+    \small 9131732320 $|$ \href{mailto:rajyadav25974@gmail.com}{\underline{rajyadav25974@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/raj-yadav-661665320}{\underline{linkedin.com/in/raj-yadav}} $|$
+    \href{https://github.com/Raj-ya664}{\underline{github.com/Raj-ya664}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Professional Summary}
+\small{
+Ambitious \textbf{Full Stack Developer} with experience building responsive web and mobile applications. Proficient in React.js, Node.js, Express.js, and AWS Cloud. Skilled in integrating APIs, database management (PostgreSQL, MySQL, MongoDB), and UI/UX design. Experienced in collaborative development through Smart India Hackathon and Commonwealth Bank Virtual Internship, with a passion for creating scalable, AI-powered solutions and continuous learning.
+}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+ \textbf{Languages:} HTML, CSS, JavaScript, Python, C/C++, YAML \\
+ \textbf{Frameworks \& Tools:} Node.js, React.js, React Native, Express.js, Tailwind CSS, Material UI, Figma, Power BI, Bun, NPM, GitHub, Docker, VS Code, Cursor, Google Colab \\
+ \textbf{Databases:} PostgreSQL, MySQL, MongoDB \\
+ \textbf{Libraries:} NumPy, Pandas, Matplotlib, Seaborn \\
+ \textbf{Cloud:} AWS (EC2, IAM, S3, AMI, EBS, and 15+ services) \\
+ \textbf{Operating Systems:} Windows, Ubuntu, CentOS \\
+ \textbf{Core Subjects:} DBMS, Object-Oriented Programming (OOP), Data Structures \& Algorithms (DSA), Computer Networks
+}}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Smart India Hackathon (SIH) Participant — Front-End Engineer}{2024}
+    {Team Project: AI-Powered Timetable Generator}{India}
+    \resumeItemListStart
+      \resumeItem{Collaborated in a team to design and develop an \textbf{AI-powered Timetable Generator} for institutions.}
+      \resumeItem{Led the \textbf{frontend development} using React.js, Tailwind CSS, and Figma for UI/UX design.}
+      \resumeItem{Integrated REST APIs and implemented responsive layouts for seamless AI interaction.}
+      \resumeItem{Worked closely with backend and ML engineers for data-driven automation features.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Commonwealth Bank Virtual Internship — Front-End Developer}{2024}
+    {Forage Virtual Internship Program}{Remote}
+    \resumeItemListStart
+      \resumeItem{Designed and developed a professional \textbf{Landing Page} for the Commonwealth Bank as part of a virtual internship.}
+      \resumeItem{Implemented responsive and accessible web design using HTML, CSS, and JavaScript.}
+      \resumeItem{Enhanced user experience by applying modern UI/UX practices and frontend optimization.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{Real-Time Chat Application} $|$ \emph{Node.js, Express.js, Socket.io, React.js (Vite), CSS}}{2024}
+    \resumeItemListStart
+      \resumeItem{Built a real-time chat platform enabling instant messaging using Socket.io.}
+      \resumeItem{Designed REST APIs using Node.js and Express.js; developed frontend with React.js (Vite).}
+      \resumeItem{Implemented user authentication, typing indicators, and live updates.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{AI Image Generator} $|$ \emph{Gemini API, React.js, Node.js}}{2024}
+    \resumeItemListStart
+      \resumeItem{Developed an AI-powered image generation tool using Gemini API integration.}
+      \resumeItem{Built responsive frontend with React.js and Tailwind CSS for enhanced UI/UX.}
+      \resumeItem{Optimized API usage and improved rendering performance for quick outputs.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Mobile Calculator App} $|$ \emph{React Native, Expo}}{2023}
+    \resumeItemListStart
+      \resumeItem{Created a fully functional calculator app supporting real-time calculations.}
+      \resumeItem{Implemented intuitive UI using React Native components with smooth transitions.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS & CERTIFICATIONS-----------
+\section{Achievements \& Certifications}
+\resumeSubHeadingListStart
+  \resumeItem{Completed \textbf{AWS Cloud Foundation Course}.}
+  \resumeItem{Earned \textbf{Cisco: Python Essentials} certification.}
+  \resumeItem{Earned \textbf{Cisco: Introduction to Data Science} certification.}
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Bachelor of Technology in Computer Science Engineering (Data Science)}{2023 -- 2027}
+    {Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)}{CGPA: 7.19 (Current) | SGPA: 7.63}
+\resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
