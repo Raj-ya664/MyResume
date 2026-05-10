@@ -1,0 +1,151 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+% Slightly reduced top/bottom margins to keep it on one page
+\usepackage[left=0.7in, right=0.7in, top=0.55in, bottom=0.55in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{lmodern}
+
+\renewcommand\labelitemi{\textbf{--}}
+\setlist[itemize]{
+    leftmargin=*,
+    itemsep=0pt,
+    topsep=1pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+\linespread{1.00}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue!60!black
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Fix: Removed \scshape from the section format to avoid the font error if used with \textbf
+\titleformat{\section}{\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{2pt}]
+\titlespacing{\section}{0pt}{9pt}{7pt}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\begin{document}
+
+%-------------------- HEADER --------------------
+\begin{center}
+    % Fix: Using \textbf OR \scshape, not both, to avoid the 'T1/lmr/bx/sc' error
+    {\Huge \textbf{Raj Yadav}} \\ \vspace{2pt}
+    \normalsize +91-9131732320 $|$
+    \href{mailto: rajyadav25974@gmail.com}{rajyadav25974gmail.com} $|$  
+    \href{https://github.com/Raj-ya664}{GitHub} $|$ 
+    \href{https://www.linkedin.com/in/raj-yadav-661665320}{LinkedIn}
+\end{center}
+
+\vspace{-4pt}
+
+%%-------------------- EDUCATION --------------------
+\section*{Education}
+\textbf{Bachelor of Technology in Computer Science Engineering (Data Science)} \hfill 2023 -- 2027 \\
+Gyan Ganga Institute of Technology and Sciences (RGPV) \hfill CGPA: 7.26/10
+
+%-------------------- SKILLS --------------------
+\section*{Technical Skills}
+\vspace{2pt}
+\textbf{Languages:} JavaScript, TypeScript, Python, C/C++ \\
+\textbf{Backend:} Node.js, Express.js, NestJS \\
+\textbf{Frontend:} React.js, Next.js, Tailwind CSS, HTML/CSS, React Native \\
+\textbf{Databases:} MongoDB, PostgreSQL, Redis, MySQL \\
+\textbf{DevOps \& Tools:} Docker, Git, GitHub, Linux \\
+\textbf{Cloud:} AWS (EC2, S3, IAM 15+ Services) \\
+\textbf{Operating System:} Ubuntu, Windos, Linux \\
+\textbf{CS Fundamentals:} DSA, Operating System, Data Base Management System, Object-Oriented-Programming
+
+%-------------------- PROJECTS --------------------
+\section*{Projects}
+\vspace{2pt}
+
+\textbf{Phone-Pay Backend clone } 
+\hfill \href{https://github.com/Raj-ya664/phone-pay-mern-backend.git}{GitHub} $|$ \href{}{Live} \\
+\textit{Tech Stack: Node.js, Express.js , Docker, MongoDB}
+\begin{itemize}
+   \item Built a PhonePe-inspired digital payment backend using Node.js, Express.js, and MongoDB, with modular APIs for authentication, wallet management, and peer-to-peer transactions.
+   \itemImplemented JWT-based authentication and secure credential handling with bcrypt, including MPIN setup and verification for protected payment flows.
+   \item Developed core payment features such as add money, bill payment, balance tracking, and money transfer via phone number or UPI ID, with transaction history support.
+   \item Integrated Swagger API documentation and Docker/Docker Compose setup to improve API testing, backend portability, and deployment readiness.
+\end{itemize}
+
+\vspace{2pt}
+
+\textbf{Anonymous chat rooms -- Real-Time chat Applictaion} 
+\hfill \href{https://github.com/Raj-ya664/chating_web_app-}{GitHub} $|$ 
+\href{https://chating-web-app-phi.vercel.app/}{Live} \\
+\textit{Tech Stack: Node.js, Express.js, Socket.io, React.js (Vite), CSS}
+\begin{itemize}
+   \item Built a real-time chat platform enabling instant messaging using Socket.io
+   \item Designed REST APIs using Node.js and Express.js; developed frontend with React.js (Vite)
+   \item Implemented user authentication, typing indicators, and live updates.
+\end{itemize}
+
+\vspace{2pt}
+
+\textbf{Calculator Mobile-App} 
+\hfill \href{https://github.com/Raj-ya664/Calculator-mobile}{GitHub} $|$ 
+\href{https://gl.app/}{APK} \\
+\textit{Tech Stack: React Native, Expo}
+\begin{itemize}
+   \item Created a fully functional calculator app supporting real-time calculations.
+   \item Implemented intuitive UI using React Native components with smooth transitions.
+   
+\end{itemize}
+
+\vspace{2pt}
+
+\textbf{AI Image Genrator -- Text-To-Image} 
+\hfill \href{https://github.com/Raj-ya664/AI_image_genrator_web_app.git}{GitHub} $|$ 
+\href{https://shaadibio-pf3j.onrender.com}{Live} \\
+\textit{Tech Stack: Node.js, Express.js, Gemini API,React.js}
+\begin{itemize}
+   \item Developed an AI-powered image generation tool using Gemini API integration.
+   \itemBuilt responsive frontend with React.js and Tailwind CSS for enhanced UI/UX.
+   \item Optimized API usage and improved rendering performance for quick outputs.
+\end{itemize}
+
+%-------------------- EXPERIENCE --------------------
+
+
+%-------------------- ACHIEVEMENTS --------------------
+\section*{Achievements \& Certifications}
+
+\textbf{Debugging Champion 2026 Winner}
+\begin{itemize}
+    \item Won 1st Prize in the Debugging Championship at Gyan Ganga Institute of Technology and Sciences by solving competitive programming and debugging challenges.
+\end{itemize}
+
+\vspace{2pt}
+
+\textbf{Commonwealth Bank Virtual Experience (Forage)}
+\begin{itemize}
+    \item Completed virtual internship simulating real-world banking technology scenarios
+\end{itemize}
+
+\vspace{2pt}
+
+\textbf{Certifications}
+\begin{itemize}
+    \item AWS Cloud Foundations Certification
+    \item AWS Cloud Practitioner Essentials 
+    \item Cisco Python Essentials Certification
+    \item Cisco CCNA 1,2,3
+    \item MongoDB Intro MongoDB Atlas 
+    \item Databricks Academy Genrative AI Fundamental
+    \item Cisco Introduction To Data Science 
+\end{itemize}
+
+\end{document}
